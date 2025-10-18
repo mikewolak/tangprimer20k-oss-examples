@@ -1,0 +1,26 @@
+# Build artifacts
+*.json
+*_pnr.json
+*.fs
+*.rpt
+abc.history
+
+# Logs
+logs/*.log
+
+# Exclude artifacts directory (binaries)
+artifacts/*.fs
+
+# Allow directory structure
+!.gitkeep
+
+# Editor/IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
